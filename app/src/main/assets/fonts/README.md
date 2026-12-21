@@ -1,0 +1,1 @@
+Place your lawfully obtained Noori / Jameel Noori Nastaleeq Regular TTF here as `noori_nastaleeq_regular.ttf`. Do not use Bold or Kasheeda. Font assets are optional, git-ignored, and not included in this package. See the project README for details.
